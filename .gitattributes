@@ -1,0 +1,4 @@
+# mem-core cluster: these files carry exact bytes; git must never
+# convert line endings on any platform (ACTIVE.md section 3.3).
+*.md -text
+*.jsonl -text
